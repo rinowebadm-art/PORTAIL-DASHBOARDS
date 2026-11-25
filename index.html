@@ -153,10 +153,7 @@ button:focus-visible,a:focus-visible{outline:3px solid var(--blue);outline-offse
 <footer>ADM VALUE · Portail central des dashboards de suivi</footer>
 <script>
 /* Ajouter les futurs dashboards dans cette liste. */
-const DASHBOARDS = [
- {nom:"LIRIS",categorie:"Production",description:"Accédez au dashboard de production et aux indicateurs de suivi LIRIS.",url:"https://rinowebadm-art.github.io/DASH-BOARD-LIRIS/",couleur:"#4a89c4"},
- {nom:"ASAP",categorie:"Production",description:"Retrouvez le suivi de production, la DMT et les indicateurs de qualité ASAP.",url:"https://rinowebadm-art.github.io/DASH-BOARD-ASAP/",couleur:"#b9682d"}
-];
+const DASHBOARDS = [ {nom:"LIRIS",categorie:"Production",description:"Accédez au dashboard de production et aux indicateurs de suivi LIRIS.",url:"https://rinowebadm-art.github.io/DASH-BOARD-LIRIS/",couleur:"#4a89c4"}, {nom:"ASAP",categorie:"Production",description:"Retrouvez le suivi de production, la DMT et les indicateurs de qualité ASAP.",url:"https://rinowebadm-art.github.io/DASH-BOARD-ASAP/",couleur:"#b9682d"}, {nom:"Découpe",categorie:"Production",description:"Consultez les volumes découpés par site, le prévu, le reçu et la QP.",url:"https://rinowebadm-art.github.io/DASH-BOARD-DECOUPE/",couleur:"#287d70"}];
 const grid=document.getElementById("dashboardGrid");
 const search=document.getElementById("search");
 const count=document.getElementById("count");
